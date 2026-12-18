@@ -2,12 +2,14 @@
 
 public static class Commands
 {
-    public const string Help =
+     public const string Help =
         "Команды: w — вверх, s — вниз, a — влево, d — вправо; " +
         "i — сумка; use N — использовать предмет номер N; " +
         "shop — товары торговца; buy N — купить товар номер N; " +
+        "rest — отдых, +2 HP; " +
+        "monsters — живые монстры; " +
+        "sell N — продать предмет номер N; " +
         "help — эта подсказка; q — выйти.";
-
     // Первое слово строки маленькими буквами: "  USE 2 " → "use". Пустая строка → "".
     public static string Word(string line)
     {

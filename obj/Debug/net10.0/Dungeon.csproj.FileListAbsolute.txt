@@ -1,0 +1,15 @@
+C:\Users\kuany\p42-27-05-dungeon-commands\bin\Debug\net10.0\Dungeon.exe
+C:\Users\kuany\p42-27-05-dungeon-commands\bin\Debug\net10.0\Dungeon.deps.json
+C:\Users\kuany\p42-27-05-dungeon-commands\bin\Debug\net10.0\Dungeon.runtimeconfig.json
+C:\Users\kuany\p42-27-05-dungeon-commands\bin\Debug\net10.0\Dungeon.dll
+C:\Users\kuany\p42-27-05-dungeon-commands\bin\Debug\net10.0\Dungeon.pdb
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\Dungeon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\Dungeon.AssemblyInfoInputs.cache
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\Dungeon.AssemblyInfo.cs
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\Dungeon.csproj.CoreCompileInputs.cache
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\Dungeon.sourcelink.json
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\Dungeon.dll
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\refint\Dungeon.dll
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\Dungeon.pdb
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\Dungeon.genruntimeconfig.cache
+C:\Users\kuany\p42-27-05-dungeon-commands\obj\Debug\net10.0\ref\Dungeon.dll

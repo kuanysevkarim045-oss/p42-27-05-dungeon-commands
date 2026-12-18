@@ -87,4 +87,24 @@ public static class Renderer
 
         return text;
     }
+        // Живые монстры (команда monsters): имя, клетка и здоровье каждого.
+    public static string MonstersText(Game game)
+    {
+        string text = "";
+
+        for (int i = 0; i < game.Monsters.Length; i++)
+        {
+            Monster monster = game.Monsters[i];
+            if (!monster.IsAlive)
+                continue;
+
+            if (text != "")
+                text += "; ";
+            text += monster.Name + " (" + monster.X + ", " + monster.Y + ") " + monster.Health + " HP";
+        }
+
+        if (text == "")
+            return "Монстров не осталось.";
+        return "Монстры: " + text + ".";
+    }
 }

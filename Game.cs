@@ -44,9 +44,11 @@ public class Game
             case "d": message = Actions.Move(this, 1, 0); break;    // вправо: x растёт
             case "use": message = Actions.UseItem(this, number); break;
             case "buy": message = Actions.Buy(this, number); break;
-
+            case "rest": message = Actions.Rest(this); break;
+                        case "sell": message = Actions.Sell(this, number); break;
             case "i": return Renderer.BagText(Player);
             case "shop": return Renderer.ShopText(Shop);
+                        case "monsters": return Renderer.MonstersText(this);
             case "help": return Commands.Help;
             default: return "Неизвестная команда. Введите help.";
         }

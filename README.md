@@ -6,8 +6,8 @@
 
 | | ФИО | GitHub |
 |---|---|---|
-| Номер команды | | |
-| Студент 1 | | |
+| Номер команды | 6| |
+| Студент 1 | Абышев Рустем Асхатович| igataullin181|
 | Студент 2 | | |
 
 ## Условие
@@ -161,9 +161,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Команда rest | | |
-| 2. Команда monsters | | |
-| 3. Команда sell N | | |
+| 1. Команда rest | Actions.cs, Game.cs, Commands.cs | Actions.Rest (метод); case "rest" в Game.Execute; строка rest в Commands.Help |
+| 2. Команда monsters | Renderer.cs, Game.cs, Commands.cs | Renderer.MonstersText (метод); case "monsters" в Game.Execute; строка monsters в Commands.Help |
+| 3. Команда sell N | Actions.cs, Game.cs, Commands.cs | Actions.Sell (метод); case "sell" в Game.Execute; строка sell N в Commands.Help |
 
 ## Как выполнить
 

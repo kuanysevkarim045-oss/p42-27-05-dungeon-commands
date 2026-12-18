@@ -1,4 +1,4 @@
-// Действия игрока: шаг, использование предмета, покупка.
+// Действия игрока: шаг, использование предмета, покупка, отдых, продажа.
 // Каждый метод возвращает сообщение, которое увидит игрок.
 
 public static class Actions
@@ -94,5 +94,35 @@ public static class Actions
             return "Торговца здесь нет. Он стоит на клетке $.";
 
         return game.Shop.Buy(player, number);
+    }
+
+    // Отдых: игрок восстанавливает 2 HP, но не выше максимума.
+    public static string Rest(Game game)
+    {
+        Player player = game.Player;
+        player.Heal(2);
+        return "Вы отдохнули. Здоровье: " + player.Health + ".";
+    }
+
+    // Продажа предмета из сумки номер number. Продавать можно, только стоя на клетке торговца.
+    // Продаётся за половину цены, с округлением вниз. Ключ продать нельзя.
+    public static string Sell(Game game, int number)
+    {
+        Player player = game.Player;
+        if (!game.Map.IsShop(player.X, player.Y))
+            return "Торговца здесь нет. Он стоит на клетке $.";
+
+        int index = number - 1;
+        Item item = player.Bag.Get(index);
+        if (item == null)
+            return "В сумке нет предмета с номером " + number + ".";
+
+        if (item.Kind == Item.Key)
+            return "Ключ продать нельзя.";
+
+        int price = item.Price / 2;
+        player.Bag.RemoveAt(index);
+        player.AddGold(price);
+        return "Вы продали: " + item.Name + " за " + price + " зол.";
     }
 }
